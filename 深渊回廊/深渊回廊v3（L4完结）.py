@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-深渊回廊 (Abyss Corridor) v0.1
+深渊回廊 (Abyss Corridor) v3
 一条向下的地牢，三层敌人，一个 Boss。只用 Python 标准库，不用装任何第三方包。
 
 运行方式：
